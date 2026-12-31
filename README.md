@@ -18,3 +18,6 @@ python -m unittest test_slot_finder -v
 ## Requirements
 - BR-01: Earliest available filming slot
 - BR-02: Booking confirmation and event reminder
+## Known limitations
+- The function does not stop two clients from booking the same slot at the same moment. The booking system must lock the slot first.
+- It assumes one filming team, so only one event can happen at a time.
